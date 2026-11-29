@@ -73,12 +73,12 @@ CREATE TABLE `p3_pair_summary` (
   `GO_CC_Jaccard` double DEFAULT NULL,
   `Location_Jaccard` double DEFAULT NULL,
   `Expression_Comparison_Status` longtext,
-  `Comparable_Tissue_Count` longtext,
-  `Both_Present_Count` longtext,
-  `Both_Absent_Count` longtext,
+  `Comparable_Tissue_Count` bigint DEFAULT NULL,
+  `Both_Present_Count` bigint DEFAULT NULL,
+  `Both_Absent_Count` bigint DEFAULT NULL,
   `Shared_Present_Tissues` longtext,
-  `Expression_Call_Agreement` longtext,
-  `Present_Tissue_Jaccard` longtext,
+  `Expression_Call_Agreement` double DEFAULT NULL,
+  `Present_Tissue_Jaccard` double DEFAULT NULL,
   `Pair_Note` longtext
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;

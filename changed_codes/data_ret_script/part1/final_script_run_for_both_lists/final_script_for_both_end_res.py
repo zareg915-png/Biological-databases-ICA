@@ -2,21 +2,14 @@
 # =============================================================================
 # GenAI declaration: Tool: Claude (Anthropic)
 # Use: review and corrected comments
+#Adapted from: S. Tomlinson (2026), "ICA Example Code", ConnecttoNCBI.py,Biological Databases module materials (supplied Nov 2026).
 # =============================================================================
 """Part 1 (p1_basic_anno): resolve input gene labels to current human NCBI Gene records.
 
 For each dataset (development, challenge) every input label (symbol, alias or
 human Ensembl gene ID) is searched in NCBI Gene via E-utilities, checked to be a
 current human gene, and annotated with its NCBI summary fields and Ensembl
-(ENSG) cross-references. One row is written per input, in input order, so
-unresolved, ambiguous and repeated inputs are kept and explained rather than
-dropped.
-
-Output: <project root>/OP1_data/part1_data/final_data/<dataset>/ncbi_gene_summary2.tsv
-(plain, unquoted TSV; columns as in COLUMNS below).
-
-This module also provides the shared HTTP, NCBI and file helpers and the
-run() entry point that Part 2 imports, so keep its file name p1_basic_anno.py.
+(ENSG) cross-references. 
 
 Exit codes: 0 = all outputs written cleanly; 2 = outputs written but some
 lookups need attention (see Resolution_Status / Resolution_Note);
@@ -43,14 +36,12 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
-# Input gene lists from the assignment brief. 
+# Input gene lists 
 GENES = {
     "development": "BRCA1 BRCA2 TP53 EGFR MYC APOE CFTR ACE2 TNF VEGFA".split(),
     "challenge": "MYC c-Myc Blah ENSG00000136997 AADACL2 Plet1 HYDIN ENSG00000261846 XIST MALAT1".split(),
 }
-# Output column order. CHANGED in review: reordered to the agreed pipeline
-# order and Chromosome removed. The MySQL loader rejects any other header
-# order, and the database schema/dump follows this order.
+# Output column order. The MySQL loader rejects any other header order, and the database schema/dump follows this order.
 COLUMNS = """Query_Symbol Official_Symbol Official_Name Gene_ID ENSG_IDs Map_Location
              Other_Aliases Summary Resolution_Status Resolution_Note Same_Gene_Note""".split()
 

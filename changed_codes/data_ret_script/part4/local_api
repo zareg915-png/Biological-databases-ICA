@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# =============================================================================
-# GenAI declaration: Tool: Claude (Anthropic)
-# Use: review and corrected comments
-# =============================================================================
 """Part 4: cross-check Part 1's NCBI annotations against the course's local API.
 
 Input:  OP1_data/part1_data/final_data/<dataset>/ncbi_gene_summary2.tsv (Part 1)

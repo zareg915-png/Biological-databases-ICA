@@ -7,8 +7,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000012048",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -17,8 +17,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000017146",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -27,8 +27,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000139618",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -37,8 +37,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000041147",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -47,8 +47,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000141510",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -57,8 +57,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000059552",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -67,8 +67,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000146648",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -77,8 +77,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000020122",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -87,8 +87,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000136997",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -97,8 +97,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000022346",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -107,8 +107,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000130203",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -117,8 +117,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000002985",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -127,8 +127,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000001626",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -137,8 +137,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000041301",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -147,8 +147,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000130234",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -157,8 +157,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000015405",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -167,8 +167,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000232810",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -177,8 +177,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000024401",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Human",
@@ -187,8 +187,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSG00000112715",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     },
     {
       "Species": "Mouse",
@@ -197,8 +197,8 @@
       "Gene_Type": "PROTEIN_CODING",
       "Ensembl_IDs": "ENSMUSG00000023951",
       "UniProt_Status": "reviewed_found",
-      "Bgee_Status": "lookup_failed",
-      "Notes": "Bgee: www.bgee.org returned HTTP 403."
+      "Bgee_Status": "retrieved",
+      "Notes": ""
     }
   ],
   "proteins": [
